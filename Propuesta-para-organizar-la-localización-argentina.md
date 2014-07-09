@@ -75,7 +75,7 @@ Esta propuesta recomienda usar un repositorio por módulo de la localización. T
 * l10n_ar_bank *
 * l10n_ar_fpoc
 * l10n_ar_receipt
-* l10n_ar_states
+* l10n_ar_states *
 * l10n_ar_wsafip_fe
 
 > Nota: estos son ejemplos.
