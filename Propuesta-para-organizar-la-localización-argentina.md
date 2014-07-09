@@ -68,7 +68,7 @@ Esta propuesta recomienda usar un repositorio por módulo de la localización. T
 * l10n_ar_wsafip_fex
 * l10n_ar_account_check_duo *
 * l10n_ar_chart_generic *
-* l10n_ar_partner_title
+* l10n_ar_partner_title *
 * l10n_ar_sale
 * l10n_ar_wsafip
 * l10n_ar_wsafip_puc
