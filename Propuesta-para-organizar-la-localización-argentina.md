@@ -59,15 +59,15 @@ La utilización de colores permite determinar dependencias de forma organizada, 
 
 Esta propuesta recomienda usar un repositorio por módulo de la localización. Todos los módulos deben tener su trunk en el grupo de la localización. El desarrollo debe ser en forks de los usuarios, y solo los merges deben ser trabajados en el trunk del grupo. Por lo tanto, esto implica tener varios repositorios:
 
-* l10n_ar_generic_chart
-* l10n_ar_account_check_debit_note
-* l10n_ar_base_vat
-* l10n_ar_invoice
+* l10n_ar_generic_chart *
+* l10n_ar_account_check_debit_note ***
+* l10n_ar_base_vat **
+* l10n_ar_invoice **
 * l10n_ar_reports_samples
 * l10n_ar_vat_reports
 * l10n_ar_wsafip_fex
-* l10n_ar_account_check_duo
-* l10n_ar_chart_generic
+* l10n_ar_account_check_duo *
+* l10n_ar_chart_generic *
 * l10n_ar_partner_title
 * l10n_ar_sale
 * l10n_ar_wsafip
@@ -79,3 +79,7 @@ Esta propuesta recomienda usar un repositorio por módulo de la localización. T
 * l10n_ar_wsafip_fe
 
 > Nota: estos son ejemplos.
+
+* Funcionan en RC8
+** Necesita cambios
+*** No es necesario implementarlo
