@@ -66,7 +66,7 @@ Esta propuesta recomienda usar un repositorio por módulo de la localización. T
 * l10n_ar_reports_samples
 * l10n_ar_vat_reports
 * l10n_ar_wsafip_fex
-* l10n_ar_account_check_duo *
+* l10n_ar_account_check_duo **
 * l10n_ar_chart_generic *
 * l10n_ar_partner_title *
 * l10n_ar_sale
@@ -77,7 +77,7 @@ Esta propuesta recomienda usar un repositorio por módulo de la localización. T
 * l10n_ar_receipt
 * l10n_ar_states *
 * l10n_ar_wsafip_fe
-* account_check
+* account_check **
 
 > Nota: estos son ejemplos.
 
