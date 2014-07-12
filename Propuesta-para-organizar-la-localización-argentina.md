@@ -62,7 +62,7 @@ Esta propuesta recomienda usar un repositorio por módulo de la localización. T
 * l10n_ar_generic_chart *
 * l10n_ar_account_check_debit_note ***
 * l10n_ar_base_vat **
-* l10n_ar_invoice **
+* l10n_ar_invoice ** (ya esta listo para usarse, ya funciona en v8)
 * l10n_ar_reports_samples
 * l10n_ar_vat_reports
 * l10n_ar_wsafip_fex
