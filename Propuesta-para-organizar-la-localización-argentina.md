@@ -78,6 +78,7 @@ Esta propuesta recomienda usar un repositorio por módulo de la localización. T
 * l10n_ar_states *
 * l10n_ar_wsafip_fe
 * account_check **
+* https://github.com/morrillo/l10n_ar_vatreport_view
 
 > Nota: estos son ejemplos.
 
