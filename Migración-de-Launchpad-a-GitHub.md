@@ -1,9 +1,11 @@
-Ejecutar...
-
+Convierte todo el repositorio de launchpad en uno git
 
     cd [Working Directory]
-    bzr branch lp:~cristian-rocha/openerp-l10n-ar-localization/8.0 bzr\_l10n\_ar
-    git init l10n\_ar
-    cd l10n\_ar
-    bzr fast-export --plain ..\bzr\_l10n\_ar | git fast-import
+    bzr branch lp:~cristian-rocha/openerp-l10n-ar-localization/8.0 bzr_l10n_ar
+    git init l10n_ar
+    cd l10n_ar
+    bzr fast-export --plain ..\bzr_l10n_ar | git fast-import
     git reset --hard
+
+Ahora para romper el repositorio git en varios...
+
