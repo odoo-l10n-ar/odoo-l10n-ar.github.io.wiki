@@ -28,6 +28,7 @@ Deben estar catalogados con los siguientes tags.
     + README.md [Readme en formato Markdown]
     + AUTHORS   [Listado de autores, ver formato más adelante]
     + LICENSE   [Licencia GPL]
+    + .gitignore [Filtro de archivos a no tener en cuenta al realizar commit]
 
 El nombre del repositorio debe ser caracteres alfanuméricos del inglés en minúsculas [a-z0-9] y solo pueden contener el símbolo menos [-] para separar palabras. La expresión regular que los valida es:
 
