@@ -78,7 +78,10 @@ Para los archivos .yml (YAML) no se definió aún una cabecera y pie de página.
 
 Condiciones de los respositorios:
 
- * Inicial
- * Alpha
- * Beta
- * Estable
+* Homologado. el módulo cumple con todos los requisitos de este documento.
+* Migrado. el módulo fue recientemente migrado de otro repositorio y no fue evaluado.
+* Draft. el módulo recién está escribiendose. No es funcional o no tiene ningún test automático implementado.
+* Alpha. el módulo es funcional pero hay test automáticos que no se están cumpliendo.
+* Beta. el módulo es funcional y se cumplen con todos los test automáticos desarrollados.
+* Estable. el módulo es funcional, cumple con todos los test automáticos y fue probado en ambiente de producción.
+* Abandonado. el módulo no tiene responsable de soporte y mantenimiento.
