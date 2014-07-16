@@ -11,6 +11,6 @@ Ahora para romper el repositorio git en varios...
 
 En el directorio padre:
 
-    for r in *; do
-    git subtree split -P $r -b $r
-    done
+    for r in *; do git subtree split -P $r -b $r; done
+
+Esto crea en cada directorio un nuevo branch con solo información de ese directorio
