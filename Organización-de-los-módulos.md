@@ -8,7 +8,11 @@ El siguiente documento describe cual debería ser la estructura de los repositor
     + AUTHORS   [Listado de autores, ver formato más adelante]
     + LICENSE   [Licencia GPL]
 
-El nombre del repositorio debe ser caracteres alfanuméricos americanos [a-z0-9] y solo pueden contener el símbolo menos [-] para separar palabras. La expresión regular que los valida es: ^[a-z][a-z0-9-]*$
+El nombre del repositorio debe ser caracteres alfanuméricos americanos [a-z0-9] y solo pueden contener el símbolo menos [-] para separar palabras. La expresión regular que los valida es:
 
-Los nombres de los addons tienen la misma estructura que el nombre del repositorio, pero en ves de tener el caracter [-] para separar palabras, se usa el caracter [_]. La expresión regular que los valida es: ^[a-z][a-z0-9_]*$
+    ^[a-z][a-z0-9-]*$
+
+Los nombres de los addons tienen la misma estructura que el nombre del repositorio, pero en ves de tener el caracter [-] para separar palabras, se usa el caracter [_]. La expresión regular que los valida es: 
+
+    ^[a-z][a-z0-9_]*$
 
