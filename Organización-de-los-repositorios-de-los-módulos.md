@@ -1,4 +1,20 @@
-El siguiente documento describe cual debería ser la estructura de los repositorios para soportar los módulos.
+# Homologación de Módulos
+
+Para que un módulo pueda ser considerado homologado por la Otra localización, debe considerarse los siguientes puntos de evaluación.
+
+## Condiciones de los respositorios
+
+Deben estar catalogados con los siguientes tags.
+
+* Homologado. el módulo cumple con todos los requisitos de este documento.
+* Migrado. el módulo fue recientemente migrado de otro repositorio y no fue evaluado.
+* Draft. el módulo recién está escribiendose. No es funcional o no tiene ningún test automático implementado.
+* Alpha. el módulo es funcional pero hay test automáticos que no se están cumpliendo.
+* Beta. el módulo es funcional y se cumplen con todos los test automáticos desarrollados.
+* Estable. el módulo es funcional, cumple con todos los test automáticos y fue probado en ambiente de producción.
+* Abandonado. el módulo no tiene responsable de soporte y mantenimiento.
+
+## Estructura de directorios del repositorio
 
     [nombre repositorio]
     + addons    [directorio donde se encuentra el addon o los addons relacionados]
@@ -20,6 +36,8 @@ El nombre del repositorio debe ser caracteres alfanuméricos del inglés en min�
 Los nombres de los addons tienen la misma estructura que el nombre del repositorio, pero en ves de tener el caracter [-] para separar palabras, se usa el caracter [_]. La expresión regular que los valida es: 
 
     ^[a-z][a-z0-9_]*$
+
+## Contenido de los archivos fuentes
 
 Los archivos fuente python deben tener como cabecera el siguiente texto:
 
@@ -75,13 +93,3 @@ y como pie de página:
          -->
 
 Para los archivos .yml (YAML) no se definió aún una cabecera y pie de página.
-
-Condiciones de los respositorios:
-
-* Homologado. el módulo cumple con todos los requisitos de este documento.
-* Migrado. el módulo fue recientemente migrado de otro repositorio y no fue evaluado.
-* Draft. el módulo recién está escribiendose. No es funcional o no tiene ningún test automático implementado.
-* Alpha. el módulo es funcional pero hay test automáticos que no se están cumpliendo.
-* Beta. el módulo es funcional y se cumplen con todos los test automáticos desarrollados.
-* Estable. el módulo es funcional, cumple con todos los test automáticos y fue probado en ambiente de producción.
-* Abandonado. el módulo no tiene responsable de soporte y mantenimiento.
