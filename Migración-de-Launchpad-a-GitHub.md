@@ -9,3 +9,8 @@ Convierte todo el repositorio de launchpad en uno git
 
 Ahora para romper el repositorio git en varios...
 
+En el directorio padre:
+
+    for r in *; do
+    git subtree split -P $r -b $r
+    done
