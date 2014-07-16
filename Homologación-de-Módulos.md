@@ -2,7 +2,7 @@
 
 Para que un módulo pueda ser considerado homologado por la Otra localización, debe considerarse los siguientes puntos de evaluación.
 
-## Condiciones de los respositorios
+## Condiciones de los repositorios
 
 Deben estar catalogados con los siguientes tags.
 
