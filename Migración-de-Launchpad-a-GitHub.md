@@ -33,8 +33,10 @@ Esto va a crear un repositorio para cada módulo.
 
     cd [Working Directory]
     GITUSER=[GITHUB USER]
+    echo Password:
+    read -s GITPASS
     for i in *; do
-        curl -u "$GITUSER" https://api.github.com/user/repos -d "{'name':'$i'}"
+        curl -u "$GITUSER:$GITPASS" https://api.github.com/user/repos -d "{'name':'$i'}"
         pushd $i
         git remote add origin git@github.com:$GITUSER/$i.git
         git push origin master
