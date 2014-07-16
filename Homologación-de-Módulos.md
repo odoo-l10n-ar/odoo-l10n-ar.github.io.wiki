@@ -125,6 +125,6 @@ La lista de autores debe tener el siguiente formato:
 
 Los autores van a ser listados en forma alfabética y deben ser todos los que aparezcan en la lista:
 
-https://github.com/odoo-l10n-ar/[nombre repositorio]/graphs/contributors
+    https://github.com/odoo-l10n-ar/[nombre repositorio]/graphs/contributors
 
 O deberían haber, históricamente, haber realizado un commit en el código.
