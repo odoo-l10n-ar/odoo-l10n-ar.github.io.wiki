@@ -2,8 +2,13 @@ El siguiente documento describe cual debería ser la estructura de los repositor
 
     [nombre repositorio]
     + addons    [directorio donde se encuentra el addon o los addons relacionados]
-    ++ [nombre addon]
-    + scripts   [directorio donde se encuentran scripts que actualizan datos o administran el repositorio]
+    ++ [ directorio con el nombre del addon]
+    +++ data    [ directorio con los datos del módulo: vistas, workflow, etc... ]
+    +++ wizard  [ directorio con los códigos para wizards ]
+    +++ i18n    [ directorio con traducciones (.po) ]
+    +++ tests   [ directorio con los tests funcionales ]
+    + scripts   [ directorio donde se encuentran scripts que actualizan datos o administran el repositorio ]
+    + design    [ información del diseño del módulo ]
     + README.md [Readme en formato Markdown]
     + AUTHORS   [Listado de autores, ver formato más adelante]
     + LICENSE   [Licencia GPL]
@@ -68,3 +73,12 @@ y como pie de página:
 
     <!-- vim:expandtab:smartindent:tabstop=4:softtabstop=4:shiftwidth=4
          -->
+
+Para los archivos .yml (YAML) no se definió aún una cabecera y pie de página.
+
+Condiciones de los respositorios:
+
+ * Inicial
+ * Alpha
+ * Beta
+ * Estable
