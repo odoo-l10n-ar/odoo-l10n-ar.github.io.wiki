@@ -8,7 +8,7 @@ El siguiente documento describe cual debería ser la estructura de los repositor
     + AUTHORS   [Listado de autores, ver formato más adelante]
     + LICENSE   [Licencia GPL]
 
-El nombre del repositorio debe ser caracteres alfanuméricos americanos [a-z0-9] y solo pueden contener el símbolo menos [-] para separar palabras. La expresión regular que los valida es:
+El nombre del repositorio debe ser caracteres alfanuméricos del inglés en minúsculas [a-z0-9] y solo pueden contener el símbolo menos [-] para separar palabras. La expresión regular que los valida es:
 
     ^[a-z][a-z0-9-]*$
 
