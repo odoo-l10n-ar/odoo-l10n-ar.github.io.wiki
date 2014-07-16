@@ -19,6 +19,7 @@ Ahora en un directorio de trabajo, donde queremos dejar todos los módulos hacem
 
     cd [Working Directory]
     BIGREPO=[Big Repository]
+    BIGREPO=$(readlink -f $BIGREPO)
     for i in $BIGREPO/*; do
         R=$(basename $i)
         mkdir $R
