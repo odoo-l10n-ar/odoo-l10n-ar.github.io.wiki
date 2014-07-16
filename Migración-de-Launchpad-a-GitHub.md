@@ -13,4 +13,20 @@ En el directorio padre:
 
     for r in *; do git subtree split -P $r -b $r; done
 
-Esto crea en cada directorio un nuevo branch con solo información de ese directorio
+Esto crea en cada directorio un nuevo branch con solo información de ese directorio.
+
+Ahora en un directorio de trabajo, donde queremos dejar todos los módulos hacemos:
+
+    cd [Working Directory]
+    BIGREPO=[Big Repository]
+    for i in $BIGREPO/*; do
+        R=$(basename $i)
+        mkdir $R
+        pushd $R
+        git init
+        git pull ../../l10n_ar/ $R
+        popd
+    done
+
+Esto va a crear un repositorio para cada módulo.
+
