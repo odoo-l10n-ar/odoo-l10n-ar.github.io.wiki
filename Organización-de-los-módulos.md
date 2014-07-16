@@ -16,3 +16,29 @@ Los nombres de los addons tienen la misma estructura que el nombre del repositor
 
     ^[a-z][a-z0-9_]*$
 
+Los archivos fuente python deben tener como cabecera el siguiente texto:
+
+    # -*- coding: utf-8 -*-
+    ##############################################################################
+    #
+    # Copyright (C) 2014 Otra localización argentina de Odoo.
+    # http://odoo-l10n-ar.github.io/
+    #
+    # This program is free software: you can redistribute it and/or modify
+    # it under the terms of the GNU General Public License as published by
+    # the Free Software Foundation, either version 3 of the License, or
+    # (at your option) any later version.
+    #
+    # This program is distributed in the hope that it will be useful,
+    # but WITHOUT ANY WARRANTY; without even the implied warranty of
+    # MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+    # GNU General Public License for more details.
+    #
+    # You should have received a copy of the GNU General Public License
+    # along with this program. If not, see <http://www.gnu.org/licenses/>.
+    #
+    ##############################################################################
+
+y el pie de página tiene que tener:
+
+    # vim:expandtab:smartindent:tabstop=4:softtabstop=4:shiftwidth=4:
