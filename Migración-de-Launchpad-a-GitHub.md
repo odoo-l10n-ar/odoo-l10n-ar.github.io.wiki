@@ -24,7 +24,7 @@ Ahora en un directorio de trabajo, donde queremos dejar todos los módulos hacem
         mkdir $R
         pushd $R
         git init
-        git pull ../../l10n_ar/ $R
+        git pull $BIGREPO $R
         popd
     done
 
