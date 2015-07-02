@@ -96,7 +96,7 @@ O deberían haber, históricamente, haber realizado un commit en el código.
 
 ## Código compatible PEP 8
 
-(PEP 8|https://www.python.org/dev/peps/pep-0008/) es una guía de estilo de programación en python. Se pide que los códigos cumplan con esta guía. Existen varias herramientas para verificar el estilo:
+[PEP 8](https://www.python.org/dev/peps/pep-0008/) es una guía de estilo de programación en python. Se pide que los códigos cumplan con esta guía. Existen varias herramientas para verificar el estilo:
 
    * http://pep8online.com/
    * https://github.com/cburroughs/pep8.py
